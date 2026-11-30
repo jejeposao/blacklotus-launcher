@@ -1,26 +1,26 @@
 {
   "relay": "wss://blacklotus-relay.onrender.com",
   "launcher": {
-    "versao": "1.3.28",
-    "version": "1.3.28",
-    "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/v1.3.28/BlackLotusLauncher.exe",
-    "sha256": "40ef45aa52af4a63a43c9e663deebc95082f6a0b3cbdd33f096b717265f4943c",
-    "sha1": "5a4957513f62722b82fc1259d5ae441e25723047",
+    "versao": "1.3.29",
+    "version": "1.3.29",
+    "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/v1.3.29/BlackLotusLauncher.exe",
+    "sha256": "eda7d0df24c7abc31345f8309f8972343d88c96c9d6cec3ef3bfd54aa2bd18d8",
+    "sha1": "19e3e278c89ee0c34518a50f92d2b5baa18cfa44",
     "obrigatoria": false,
-    "novidades": "Nova versão 1.21.11 · Fabric (beta) na Home, com instalação automática e os mods de desempenho.\nFOV Changer nos clients 1.20.1 1.4.16 e 1.8.9 1.3.12.",
+    "novidades": "RAM automática pela memória do PC (quem já tinha escolhido um valor continua com ele).\nClients 1.20.1 1.4.20 e 1.8.9 1.3.16 com o preset FPS Máximo.",
     "notes": [
-      "Nova versão 1.21.11 · Fabric (beta) na Home, com instalação automática e os mods de desempenho.",
-      "FOV Changer nos clients 1.20.1 1.4.16 e 1.8.9 1.3.12."
+      "RAM automática pela memória do PC (quem já tinha escolhido um valor continua com ele).",
+      "Clients 1.20.1 1.4.20 e 1.8.9 1.3.16 com o preset FPS Máximo."
     ],
-    "label": "v1.3.28"
+    "label": "v1.3.29"
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.19",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.19/blacklotus-client-1.4.19.jar",
-      "sha1": "e6c1d80127a0cf30b1fc3299fbbc128c76f8f27a",
-      "sha256": "ea271ac1aa2e8058143c68041487bb914bf0c6266661fc7e0cb2dd4394cc22eb",
-      "notes": "Tela Clean: efeitos de FOV em 0 agora param o FOV mesmo com o FOV Changer, liga o No Hurt Cam e não mexe no placar."
+      "version": "1.4.20",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.20/blacklotus-client-1.4.20.jar",
+      "sha1": "32870c43a2bed7080f4b5b7a535f48c25d13364a",
+      "sha256": "bcb6a43c55b79aab20681bf865cfb960297bd0bd57ee75c0a8d76d6340c541f9",
+      "notes": "Preset FPS Máximo em Perfis > Pré-configurados (vídeo leve e HUD essencial, volta pelo Desfazer) e menos trabalho por frame no client."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -30,11 +30,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.15",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.15/blacklotus-client-1.8.9-1.3.15.jar",
-      "sha1": "cce82d66e5293884d6a6c3b790b60a20663fc774",
-      "sha256": "d538ff972eb441f5ef0b88c2aa279810c0b0ba59c0ff6cb87c5581148a3ed192",
-      "notes": "Tela Clean: Sem FOV Dinâmico agora funciona mesmo com o FOV Changer ligado e o placar não é mais mexido."
+      "version": "1.3.16",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.16/blacklotus-client-1.8.9-1.3.16.jar",
+      "sha1": "3692f9e01ea87bcdaf7255e5a7d57364582d3188",
+      "sha256": "828f7ffcb825a0c5cd808d3d3e7691860e5156ac7e635fde0d91dea8102244ed",
+      "notes": "Preset FPS Máximo, FPS Boost com distância de baús/placas e cache da largura dos textos, e menos trabalho por frame."
     }
   }
 }
