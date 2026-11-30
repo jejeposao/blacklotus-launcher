@@ -16,11 +16,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.17",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.17/blacklotus-client-1.4.17.jar",
-      "sha1": "c6b7d2094374154e17a43abc76a78f945d5ea31d",
-      "sha256": "6dca93f48c5b8b1611758a2047c377ad411808c7f84f7d471486aaac7080ce4a",
-      "notes": "Perfis novos (cards, ícones, desfazer, exportar/importar código), preset Tela Clean, miras Anel A/B com Mistura vanilla e Clipe Automático (KYO REC)."
+      "version": "1.4.18",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.18/blacklotus-client-1.4.18.jar",
+      "sha1": "93bd80c09205be622e2c9e7e1ad8f3cfc96c37c8",
+      "sha256": "eb2ea0b5a628713d637c3b50cdf350967b9fcf388c4117e488abaf58486ee1d8",
+      "notes": "Perfis com cards no estilo novo (nome, ícone, editar/duplicar/excluir/exportar) e botão Editar HUD na tela de Perfis."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -30,11 +30,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.13",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.13/blacklotus-client-1.8.9-1.3.13.jar",
-      "sha1": "0fcf506f36c0a16cc816260ce73d576af54587b7",
-      "sha256": "ed5a0ac44af11ea2e5cb4b60ddd003e02bb9ecfc257cf94d84c374ae0992cd84",
-      "notes": "Clipe Automático: salva um clipe no KYO REC quando você mata alguém (F8 = clipe manual)."
+      "version": "1.3.14",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.14/blacklotus-client-1.8.9-1.3.14.jar",
+      "sha1": "c0794b302676b68a7a976a6f113f45ebab03dd68",
+      "sha256": "a8150ed89052c6de208d44032fcc6bad1d20a586b230516e536794ad78d72c2a",
+      "notes": "Tela de Perfis nova (cards, ícones, desfazer, exportar/importar código), preset Tela Clean, miras Anel A/B com Mistura vanilla e módulo Sem FOV Dinâmico."
     }
   }
 }
