@@ -16,11 +16,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.18",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.18/blacklotus-client-1.4.18.jar",
-      "sha1": "93bd80c09205be622e2c9e7e1ad8f3cfc96c37c8",
-      "sha256": "eb2ea0b5a628713d637c3b50cdf350967b9fcf388c4117e488abaf58486ee1d8",
-      "notes": "Perfis com cards no estilo novo (nome, ícone, editar/duplicar/excluir/exportar) e botão Editar HUD na tela de Perfis."
+      "version": "1.4.19",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.19/blacklotus-client-1.4.19.jar",
+      "sha1": "e6c1d80127a0cf30b1fc3299fbbc128c76f8f27a",
+      "sha256": "ea271ac1aa2e8058143c68041487bb914bf0c6266661fc7e0cb2dd4394cc22eb",
+      "notes": "Tela Clean: efeitos de FOV em 0 agora param o FOV mesmo com o FOV Changer, liga o No Hurt Cam e não mexe no placar."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -30,11 +30,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.14",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.14/blacklotus-client-1.8.9-1.3.14.jar",
-      "sha1": "c0794b302676b68a7a976a6f113f45ebab03dd68",
-      "sha256": "a8150ed89052c6de208d44032fcc6bad1d20a586b230516e536794ad78d72c2a",
-      "notes": "Tela de Perfis nova (cards, ícones, desfazer, exportar/importar código), preset Tela Clean, miras Anel A/B com Mistura vanilla e módulo Sem FOV Dinâmico."
+      "version": "1.3.15",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.15/blacklotus-client-1.8.9-1.3.15.jar",
+      "sha1": "cce82d66e5293884d6a6c3b790b60a20663fc774",
+      "sha256": "d538ff972eb441f5ef0b88c2aa279810c0b0ba59c0ff6cb87c5581148a3ed192",
+      "notes": "Tela Clean: Sem FOV Dinâmico agora funciona mesmo com o FOV Changer ligado e o placar não é mais mexido."
     }
   }
 }
