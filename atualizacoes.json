@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.21",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.21/blacklotus-client-1.4.21.jar",
-      "sha1": "a60b9b735f2679118eddd70e218ac678d250bf3a",
-      "sha256": "e436e9639433da8a683c681fe9eb946c77786b3e58757f4abc913f50a7d006b4",
-      "notes": "Mira nova \"Overlay\" (anel com ponto e bracos laterais, inverte a cor do fundo) com opcao de tamanho; a Tela Clean agora usa a Overlay pequena."
+      "version": "1.4.22",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.22/blacklotus-client-1.4.22.jar",
+      "sha1": "c254949ff011b02709d962ab10c0c57919b94d7c",
+      "sha256": "63a29a51dec0c8c2d7bd3620759c25d38d9a237996a5d1cfc4e215a2b757bdb5",
+      "notes": "Novo: BlackLotus Training Grounds (botao na tela inicial). Mundo de treino singleplayer com hub medieval, 7 NPCs e 7 arenas: Bot Fight, Aim, Bridge, Combo, Movement, Parkour e Rod, com painel e recordes. Teclas: Y volta ao hub, R reinicia."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -31,11 +31,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.17",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.17/blacklotus-client-1.8.9-1.3.17.jar",
-      "sha1": "832165f7923748b7b4fa8bf04589ad9735cccc01",
-      "sha256": "dbb534293c8744c10a5fd3def3fa6a7c15b0c2241ba760b92d3ade06b6cdb157",
-      "notes": "Mira nova \"Overlay\" (anel com ponto e bracos laterais, inverte a cor do fundo) com opcao de tamanho; a Tela Clean agora usa a Overlay pequena."
+      "version": "1.3.18",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.18/blacklotus-client-1.8.9-1.3.18.jar",
+      "sha1": "c0d032381cade052bcb835ff5c43b60133fa43d4",
+      "sha256": "ec2a6b7084127627ea4f760a6f56baae8abaff178b3d3537d171ee9850f5f5ce",
+      "notes": "Novo: BlackLotus Training Grounds (botao na tela inicial). Mundo de treino singleplayer com hub medieval, 7 NPCs e 7 arenas: Bot Fight, Aim, Bridge, Combo, Movement, Parkour e Rod, com painel e recordes. Teclas: Y volta ao hub, R reinicia."
     }
   }
 }
