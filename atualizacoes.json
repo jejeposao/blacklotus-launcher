@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.23",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.23/blacklotus-client-1.4.23.jar",
-      "sha1": "03a6647041ca3b516e3b34d6ee3d2b1b0138e0c7",
-      "sha256": "2f123988b64af161a89aba0f03b93f9ed31f167499ea57effb2b7c753133a9eb",
-      "notes": "Training Grounds v2: lobby mais leve (opcao Graficos no treino), bots com IA nova (strafe, w-tap, s-tap, combos, fuga, maca; 5 niveis que decidem diferente e 4 estilos), arena nova Recraft (hotbar, refil, recraft de sopa e troca rapida), Aim Some rapido, Rod Alvo movel, Movement Sprint Reset, precisao na Bridge, tentativas no Combo, menu do treino (tecla M ou clique no NPC) e estatisticas salvas com evolucao."
+      "version": "1.4.24",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.24/blacklotus-client-1.4.24.jar",
+      "sha1": "e0ea25dfe2d7a687ebfaa191e3b232f8d666962a",
+      "sha256": "f8096b62f2e17000c7f06bba23a8a1b79747cd12a4eb1492673406c94e250c1f",
+      "notes": "Correcao: o jogo fechava ao entrar no Training Grounds (NPC novo Blacksmith). Inclui tudo do Training Grounds v2: lobby mais leve, bots com IA nova, arena Recraft, menu do treino (tecla M) e estatisticas."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -31,11 +31,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.19",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.19/blacklotus-client-1.8.9-1.3.19.jar",
-      "sha1": "ef3419989d0f1bddcccefa2cb1834149975216aa",
-      "sha256": "1f3ab59618a1d113cd83ade4b7a9b17e53ca4fc1dcf8d6356bf51e03f8df4ed2",
-      "notes": "Training Grounds v2: lobby mais leve (opcao Graficos no treino), bots com IA nova (strafe, w-tap, s-tap, combos, fuga, maca; 5 niveis que decidem diferente e 4 estilos), arena nova Recraft (hotbar, refil, recraft de sopa e troca rapida), Aim Some rapido, Rod Alvo movel, Movement Sprint Reset, precisao na Bridge, tentativas no Combo, menu do treino (tecla M ou clique no NPC) e estatisticas salvas com evolucao."
+      "version": "1.3.20",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.20/blacklotus-client-1.8.9-1.3.20.jar",
+      "sha1": "628618c63e7fb01c0be03f5cef26a86741190dc1",
+      "sha256": "06a2b87d17bac6cfe0faa15d5dacfa943ba3e23db3a46d3febb26e0607822c05",
+      "notes": "Correcao: o jogo fechava ao entrar no Training Grounds (NPC novo Blacksmith). Inclui tudo do Training Grounds v2: lobby mais leve, bots com IA nova, arena Recraft, menu do treino (tecla M) e estatisticas."
     }
   }
 }
