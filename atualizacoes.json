@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.24",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.24/blacklotus-client-1.4.24.jar",
-      "sha1": "e0ea25dfe2d7a687ebfaa191e3b232f8d666962a",
-      "sha256": "f8096b62f2e17000c7f06bba23a8a1b79747cd12a4eb1492673406c94e250c1f",
-      "notes": "Correcao: o jogo fechava ao entrar no Training Grounds (NPC novo Blacksmith). Inclui tudo do Training Grounds v2: lobby mais leve, bots com IA nova, arena Recraft, menu do treino (tecla M) e estatisticas."
+      "version": "1.4.25",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.25/blacklotus-client-1.4.25.jar",
+      "sha1": "d870a242f7e02b6a23f105859ab7d0482447247a",
+      "sha256": "763744359ed067d6fe3eee479efef68a3bb600f867154cb9d8f63577b26c8226",
+      "notes": "Novo: aba Map no menu (Shift Direito) com atalhos e o Textures Test, uma vitrine 3D dos itens de PvP desenhada com o seu pacote de texturas ativo (arraste para girar, roda do mouse para zoom)."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -31,11 +31,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.20",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.20/blacklotus-client-1.8.9-1.3.20.jar",
-      "sha1": "628618c63e7fb01c0be03f5cef26a86741190dc1",
-      "sha256": "06a2b87d17bac6cfe0faa15d5dacfa943ba3e23db3a46d3febb26e0607822c05",
-      "notes": "Correcao: o jogo fechava ao entrar no Training Grounds (NPC novo Blacksmith). Inclui tudo do Training Grounds v2: lobby mais leve, bots com IA nova, arena Recraft, menu do treino (tecla M) e estatisticas."
+      "version": "1.3.21",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.21/blacklotus-client-1.8.9-1.3.21.jar",
+      "sha1": "8610c3ea9477886beb8ff5364ab23d1515e9897d",
+      "sha256": "43b93e7e4a5a03fd2c0644eeb0454eeee1deeb163281b6899df90e9ac09300cf",
+      "notes": "Novo: aba Map no menu (Shift Direito) com atalhos e o Textures Test, uma vitrine 3D dos itens de PvP desenhada com o seu pacote de texturas ativo (arraste para girar, roda do mouse para zoom)."
     }
   }
 }
