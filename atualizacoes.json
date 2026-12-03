@@ -1,18 +1,19 @@
 {
   "relay": "wss://blacklotus-relay.onrender.com",
   "launcher": {
-    "versao": "1.3.29",
-    "version": "1.3.29",
-    "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/v1.3.29/BlackLotusLauncher.exe",
-    "sha256": "eda7d0df24c7abc31345f8309f8972343d88c96c9d6cec3ef3bfd54aa2bd18d8",
-    "sha1": "19e3e278c89ee0c34518a50f92d2b5baa18cfa44",
+    "versao": "1.3.30",
+    "version": "1.3.30",
+    "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/v1.3.30/BlackLotusLauncher.exe",
+    "sha256": "bb897312e1b198e6236968c550571012fd583005d186882b0f8dec58cbc4cc1c",
+    "sha1": "66a5ab3c00a4efe48a859fa313798f7786c61fe6",
     "obrigatoria": false,
-    "novidades": "RAM automática pela memória do PC (quem já tinha escolhido um valor continua com ele).\nClients 1.20.1 1.4.20 e 1.8.9 1.3.16 com o preset FPS Máximo.",
+    "novidades": "Visual novo do launcher: tema preto OLED, fonte Inter, ícones novos e uma cor para cada aba.\nLoja, Amigos, Chat, Missões e Mods com cards, carregamento animado e avisos de sucesso/erro.\nAnimações curtas que desligam sozinhas se \"Efeitos de animação\" estiver desligado no Windows.",
     "notes": [
-      "RAM automática pela memória do PC (quem já tinha escolhido um valor continua com ele).",
-      "Clients 1.20.1 1.4.20 e 1.8.9 1.3.16 com o preset FPS Máximo."
+      "Visual novo do launcher: tema preto OLED, fonte Inter, ícones novos e uma cor para cada aba.",
+      "Loja, Amigos, Chat, Missões e Mods com cards, carregamento animado e avisos de sucesso/erro.",
+      "Animações curtas que desligam sozinhas se \"Efeitos de animação\" estiver desligado no Windows."
     ],
-    "label": "v1.3.29"
+    "label": "v1.3.30"
   },
   "clients": {
     "1.20.1": {
