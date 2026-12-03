@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.22",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.22/blacklotus-client-1.4.22.jar",
-      "sha1": "c254949ff011b02709d962ab10c0c57919b94d7c",
-      "sha256": "63a29a51dec0c8c2d7bd3620759c25d38d9a237996a5d1cfc4e215a2b757bdb5",
-      "notes": "Novo: BlackLotus Training Grounds (botao na tela inicial). Mundo de treino singleplayer com hub medieval, 7 NPCs e 7 arenas: Bot Fight, Aim, Bridge, Combo, Movement, Parkour e Rod, com painel e recordes. Teclas: Y volta ao hub, R reinicia."
+      "version": "1.4.23",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.23/blacklotus-client-1.4.23.jar",
+      "sha1": "03a6647041ca3b516e3b34d6ee3d2b1b0138e0c7",
+      "sha256": "2f123988b64af161a89aba0f03b93f9ed31f167499ea57effb2b7c753133a9eb",
+      "notes": "Training Grounds v2: lobby mais leve (opcao Graficos no treino), bots com IA nova (strafe, w-tap, s-tap, combos, fuga, maca; 5 niveis que decidem diferente e 4 estilos), arena nova Recraft (hotbar, refil, recraft de sopa e troca rapida), Aim Some rapido, Rod Alvo movel, Movement Sprint Reset, precisao na Bridge, tentativas no Combo, menu do treino (tecla M ou clique no NPC) e estatisticas salvas com evolucao."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -31,11 +31,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.18",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.18/blacklotus-client-1.8.9-1.3.18.jar",
-      "sha1": "c0d032381cade052bcb835ff5c43b60133fa43d4",
-      "sha256": "ec2a6b7084127627ea4f760a6f56baae8abaff178b3d3537d171ee9850f5f5ce",
-      "notes": "Novo: BlackLotus Training Grounds (botao na tela inicial). Mundo de treino singleplayer com hub medieval, 7 NPCs e 7 arenas: Bot Fight, Aim, Bridge, Combo, Movement, Parkour e Rod, com painel e recordes. Teclas: Y volta ao hub, R reinicia."
+      "version": "1.3.19",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.19/blacklotus-client-1.8.9-1.3.19.jar",
+      "sha1": "ef3419989d0f1bddcccefa2cb1834149975216aa",
+      "sha256": "1f3ab59618a1d113cd83ade4b7a9b17e53ca4fc1dcf8d6356bf51e03f8df4ed2",
+      "notes": "Training Grounds v2: lobby mais leve (opcao Graficos no treino), bots com IA nova (strafe, w-tap, s-tap, combos, fuga, maca; 5 niveis que decidem diferente e 4 estilos), arena nova Recraft (hotbar, refil, recraft de sopa e troca rapida), Aim Some rapido, Rod Alvo movel, Movement Sprint Reset, precisao na Bridge, tentativas no Combo, menu do treino (tecla M ou clique no NPC) e estatisticas salvas com evolucao."
     }
   }
 }
