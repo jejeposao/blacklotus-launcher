@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.25",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.25/blacklotus-client-1.4.25.jar",
-      "sha1": "d870a242f7e02b6a23f105859ab7d0482447247a",
-      "sha256": "763744359ed067d6fe3eee479efef68a3bb600f867154cb9d8f63577b26c8226",
-      "notes": "Novo: aba Map no menu (Shift Direito) com atalhos e o Textures Test, uma vitrine 3D dos itens de PvP desenhada com o seu pacote de texturas ativo (arraste para girar, roda do mouse para zoom)."
+      "version": "1.4.26",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.26/blacklotus-client-1.4.26.jar",
+      "sha1": "d228a26e947ba1f3d78864b32ff6d630bb5dcc14",
+      "sha256": "052cb6ddba28627c90815e942959136a79143c176e0162aca6b0e8afcdc7463e",
+      "notes": "Novo: o Textures Test (aba Map do Shift Direito) agora abre um mundo próprio: ilha com teia, molduras com itens de PvP e suportes de armadura, tudo com o seu pacote de texturas. Na 1.20.1, o Training Grounds ganhou PvP da 1.8.9 (sem recarga, sem varredura; dá pra trocar no módulo)."
     },
     "1.21.11": {
       "version": "1.0.0",
@@ -31,11 +31,11 @@
       "notes": "Primeira versão na 1.21.11 (beta): HUD, menu, PvP, chat, Modo Evento e FOV Changer."
     },
     "1.8.9": {
-      "version": "1.3.21",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.21/blacklotus-client-1.8.9-1.3.21.jar",
-      "sha1": "8610c3ea9477886beb8ff5364ab23d1515e9897d",
-      "sha256": "43b93e7e4a5a03fd2c0644eeb0454eeee1deeb163281b6899df90e9ac09300cf",
-      "notes": "Novo: aba Map no menu (Shift Direito) com atalhos e o Textures Test, uma vitrine 3D dos itens de PvP desenhada com o seu pacote de texturas ativo (arraste para girar, roda do mouse para zoom)."
+      "version": "1.3.22",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.8.9-v1.3.22/blacklotus-client-1.8.9-1.3.22.jar",
+      "sha1": "61ce4d1618cea88ba29ec980b1156dee42f6cfb6",
+      "sha256": "874f47339e5993b53635a98f29dab40156908bb6bf8f95186d473d6a3cca217f",
+      "notes": "Novo: o Textures Test (aba Map do Shift Direito) agora abre um mundo próprio: ilha com teia, molduras com itens de PvP e suportes de armadura, tudo com o seu pacote de texturas. Na 1.20.1, o Training Grounds ganhou PvP da 1.8.9 (sem recarga, sem varredura; dá pra trocar no módulo)."
     }
   }
 }
