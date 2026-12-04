@@ -17,11 +17,11 @@
   },
   "clients": {
     "1.20.1": {
-      "version": "1.4.26",
-      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.26/blacklotus-client-1.4.26.jar",
-      "sha1": "d228a26e947ba1f3d78864b32ff6d630bb5dcc14",
-      "sha256": "052cb6ddba28627c90815e942959136a79143c176e0162aca6b0e8afcdc7463e",
-      "notes": "Novo: o Textures Test (aba Map do Shift Direito) agora abre um mundo próprio: ilha com teia, molduras com itens de PvP e suportes de armadura, tudo com o seu pacote de texturas. Na 1.20.1, o Training Grounds ganhou PvP da 1.8.9 (sem recarga, sem varredura; dá pra trocar no módulo)."
+      "version": "1.4.27",
+      "url": "https://github.com/jejeposao/blacklotus-launcher/releases/download/client-1.20.1-v1.4.27/blacklotus-client-1.4.27.jar",
+      "sha1": "e8d22ffe157e1f67a3949edb4b6710b3367ef5c7",
+      "sha256": "36ebfb9187de7763af82c5e85d36603772638062c1ff167b22f639426f7d402f",
+      "notes": "Novo: IA do Client (tecla H ou \".ia <pergunta>\" no chat, só aparece para você). Tira dúvidas sobre a Healtz Craft usando a wiki oficial e sabe reconhecer clients de hack (DoomsDay, Vape e outros). Para usar, coloque a sua chave em Shift Direito > Utilidades > IA do Client > Minha API."
     },
     "1.21.11": {
       "version": "1.0.0",
